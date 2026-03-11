@@ -1,0 +1,521 @@
+order_id,order_date,customer_name,customer_email,region,product_name,category,quantity,unit_price,total_amount,status,notes
+10412,2024-06-18,Jack Taylor,jack.taylor63@example.com,West,Running Jacket,Clothing,5,278.94,1394.7,completed,Call before delivery
+10410,04/10/2024,Carol Williams,carol.williams95@example.com,South,ML in Production,Books,6,295.11,1770.66,completed,Call before delivery
+10418,2024-03-26,Bob Brown,bob.brown69@example.com,North,USB-C Hub,Electronics,7,260.15,1821.05,refunded,
+10171,2024-03-01,Hank Brown,hank.brown16@example.com,East,ML in Production,Books,7,298.92,2092.44,cancelled,Gift wrap requested
+10170,2024-07-22,Hank Evans,hank.evans50@example.com,East,Python Cookbook,Books,4,12.64,50.56,pending,Call before delivery
+10202,2024-04-25,Bob Williams,bob.williams1@example.com,South,Wireless Headphones,Electronics,14,102.43,1434.02,refunded,Call before delivery
+10224,2024-10-12,Grace Evans,grace.evans41@example.com,South,Silicone Spatula Set,Home,16,18.83,301.28,cancelled,
+10076,2024-02-11,Grace Davis,grace.davis89@example.com,South,Merino Wool Socks,Clothing,18,27.14,488.52,completed,Call before delivery
+10029,2024-07-21,Alice Davis,alice.davis80@example.com,South,ML in Production,Books,11,279.05,3069.55,completed,Call before delivery
+10367,12/01/2024,Grace Wilson,grace.wilson48@example.com,North,Waterproof Backpack,Clothing,8,224.53,1796.24,cancelled,Expedited shipping
+10009,2025-02-16,David Davis,david.davis51@example.com,East,Stainless Water Bottle,Home,3,67.24,201.72,cancelled,
+10237,2024-10-09,Alice Evans,alice.evans90@example.com,West,Wireless Headphones,Electronics,17,218.04,3706.68,cancelled,
+10297,2024-09-18,Emma Moore,emma.moore94@example.com,South,Fleece Pullover,Clothing,11,120.26,1322.86,completed,Gift wrap requested
+10370,2024-10-18,Frank Williams,frank.williams41@example.com,West,Waterproof Backpack,Clothing,6,234.78,1408.68,refunded,
+10126,2025-01-14,Frank Williams,frank.williams48@example.com,North,Portable SSD,Electronics,7,115.97,811.79,refunded,Expedited shipping
+10439,2024-12-05,Unknown Customer,,South,Foam Roller,Sports,9,29.65,266.85,pending,Missing email
+10154,2024-01-15,Hank Williams,hank.williams98@example.com,East,Mechanical Keyboard,Electronics,5,45.59,227.95,cancelled,
+10302,2024-05-10,Alice Smith,alice.smith32@example.com,North,Resistance Bands Set,Sports,8,223.52,1788.16,completed,
+10072,2024-03-05,Hank Wilson,hank.wilson24@example.com,West,Wireless Headphones,Electronics,19,88.88,1688.72,refunded,
+10172,2024-02-07,Frank Jones,frank.jones71@example.com,West,Compression Shorts,Clothing,3,244.09,732.27,cancelled,Call before delivery
+10016,2024-05-02,Bob Evans,bob.evans99@example.com,North,Fleece Pullover,Clothing,3,30.27,90.81,refunded,Gift wrap requested
+10431,2024-03-27,Unknown Customer,,North,Python Cookbook,Books,4,109.71,438.84,refunded,Missing email
+10368,2024-10-26,Hank Brown,hank.brown65@example.com,East,Bamboo Cutting Board,Home,16,20.83,333.28,completed,
+10261,2024-02-20,Hank Wilson,hank.wilson51@example.com,East,Fleece Pullover,Clothing,17,169.6,2883.2,pending,Leave at door
+10459,2024-08-03,Carol Williams,carol.williams@test.com,East,Portable SSD,Electronics,three,45.75,366.0,refunded,Quantity parsing error
+10085,2024-08-24,Hank Smith,hank.smith27@example.com,West,USB-C Hub,Electronics,17,111.72,1899.24,refunded,Expedited shipping
+10463,2024-05-13,David Williams,david.williams@test.com,West,Jump Rope,Sports,4 items,63.13,441.91,pending,Quantity parsing error
+10339,2024-04-15,Emma Brown,emma.brown13@example.com,South,Silicone Spatula Set,Home,18,83.25,1498.5,cancelled,
+10254,2024-11-13,Emma Wilson,emma.wilson78@example.com,West,ML in Production,Books,11,132.03,1452.33,pending,
+10358,2024-01-26,Emma Moore,emma.moore66@example.com,South,Foam Roller,Sports,8,195.97,1567.76,pending,
+10330,2024-06-03,Frank Williams,frank.williams91@example.com,East,Merino Wool Socks,Clothing,14,238.59,3340.26,refunded,Call before delivery
+10242,2024-12-20,Iris Martin,iris.martin85@example.com,West,Data Engineering Guide,Books,3,206.9,620.7,cancelled,
+10138,2024-06-10,Emma Martin,emma.martin8@example.com,west,Bamboo Cutting Board,Home,16,135.45,2167.2,cancelled,Expedited shipping
+10218,2024-07-11,Iris Williams,iris.williams94@example.com,North,Foam Roller,Sports,12,40.0,480.0,refunded,Gift wrap requested
+10422,2024-10-26,Jack Jones,jack.jones37@example.com,North,Mechanical Keyboard,Electronics,17,36.31,617.27,cancelled,Leave at door
+10355,2024-03-29,Frank Brown,frank.brown36@example.com,South,Running Jacket,Clothing,8,14.76,118.08,completed,Expedited shipping
+10479,2024-02-08,Customer 2,customer2@shop.com,South,Stainless Water Bottle,Home,6,51.53,385.18,pending,Total mismatch
+10420,2024-04-01,Grace Moore,grace.moore58@example.com,East,Resistance Bands Set,Sports,19,247.37,4700.03,cancelled,
+10446,2024-09-06,Unknown Customer,,West,Resistance Bands Set,Sports,9,133.48,1201.32,refunded,Missing email
+10113,2024-04-20,Carol Evans,carol.evans33@example.com,South,Python Cookbook,Books,20,5.84,116.8,pending,Gift wrap requested
+10478,2024-06-29,Customer 1,customer1@shop.com,North,Python Cookbook,Books,5,27.67,190.34,cancelled,Total mismatch
+10281,2024-11-20,Hank Davis,hank.davis42@example.com,North,Silicone Spatula Set,Home,9,209.93,1889.37,cancelled,Call before delivery
+10136,2024-06-28,Jack Williams,jack.williams98@example.com,South,Running Jacket,Clothing,5,80.51,402.55,pending,
+10477,2024-09-03,Carol Jones,carol.jones@test.com,North,Data Engineering Guide,Books,half dozen,41.35,165.4,pending,Quantity parsing error
+10091,2024-06-13,Alice Wilson,alice.wilson96@example.com,South,Fleece Pullover,Clothing,13,73.9,960.7,refunded,Leave at door
+10159,2024-10-05,Emma Smith,emma.smith46@example.com,North,LED Desk Lamp,Home,2,192.52,385.04,cancelled,
+10390,2024-12-24,Carol Evans,carol.evans79@example.com,North,Cast Iron Pan,Home,16,106.99,1711.84,refunded,
+10448,2024-03-21,Unknown Customer,,East,Resistance Bands Set,Sports,4,68.05,272.2,cancelled,Missing email
+10182,2024-08-25,Frank Moore,frank.moore17@example.com,South,Cloud Architecture,Books,5,97.21,486.05,cancelled,Expedited shipping
+10217,2024-01-17,Frank Moore,frank.moore58@example.com,East,Cast Iron Pan,Home,5,230.91,1154.55,refunded,Leave at door
+10117,2024-01-16,Hank Jones,hank.jones11@example.com,North,LED Desk Lamp,Home,14,207.39,2903.46,refunded,Expedited shipping
+10457,2025-02-27,Unknown Customer,,South,Resistance Bands Set,Sports,3,76.62,229.86,completed,Missing email
+10513,2025-12-01,Future Customer,future@example.com,South,Silicone Spatula Set,Home,4,71.32,285.28,pending,Future date
+10116,2024-10-30,Iris Taylor,iris.taylor59@example.com,North,Silicone Spatula Set,Home,8,283.89,2271.12,completed,
+10434,2024-05-23,Unknown Customer,,South,Foam Roller,Sports,5,112.7,563.5,completed,Missing email
+10516,2024-12-16,Negative Test,negative@example.com,East,Cloud Architecture,Books,-2,49.99,-99.98,completed,Negative value
+10436,2025-01-28,Unknown Customer,,South,Portable SSD,Electronics,5,86.09,430.45,refunded,Missing email
+10290,2025-01-04,Bob Jones,bob.jones18@example.com,South,Compression Shorts,Clothing,20,207.53,4150.6,pending,
+10108,2024-01-24,Grace Davis,grace.davis48@example.com,North,ML in Production,Books,4,33.67,134.68,pending,
+10134,2024-07-04,Iris Jones,iris.jones51@example.com,North,Bamboo Cutting Board,Home,8,133.52,1068.16,refunded,Expedited shipping
+10161,2025-03-01,Alice Taylor,alice.taylor26@example.com,West,Cast Iron Pan,Home,5,23.61,118.05,refunded,
+10462,2024-07-11,Emma Jones,emma.jones@test.com,South,ML in Production,Books,five,39.42,118.26,refunded,Quantity parsing error
+10149,2024-08-12,Hank Brown,hank.brown69@example.com,North,Stainless Water Bottle,Home,8,291.02,2328.16,cancelled,Gift wrap requested
+10109,2025-01-15,Jack Moore,jack.moore36@example.com,West,Foam Roller,Sports,14,198.2,2774.8,refunded,
+10424,2024-03-14,Bob Smith,bob.smith1@example.com,East,Data Engineering Guide,Books,18,263.05,4734.9,pending,Call before delivery
+10100,2024-07-15,Emma Smith,emma.smith85@example.com,West,USB-C Hub,Electronics,13,173.71,2258.23,cancelled,Leave at door
+10382,2024-07-29,Duplicate Entry,dup@example.com,North,Cloud Architecture,Books,2,61.92,123.84,pending,Duplicate order_id
+10089,2025-01-17,Alice Taylor,alice.taylor93@example.com,South,Mechanical Keyboard,Electronics,14,105.26,1473.64,cancelled,Expedited shipping
+10097,2024-07-29,Jack Brown,jack.brown64@example.com,South,Merino Wool Socks,Clothing,3,184.79,554.37,refunded,Call before delivery
+10454,2024-04-22,Unknown Customer,,West,Foam Roller,Sports,10,124.86,1248.6,pending,Missing email
+10185,2024-03-26,Duplicate Entry,dup@example.com,East,Silicone Spatula Set,Home,5,46.43,232.15,completed,Duplicate order_id
+10140,2024-11-10,Hank Martin,hank.martin84@example.com,West,Silicone Spatula Set,Home,18,286.49,5156.82,completed,Gift wrap requested
+10491,2024-03-09,Customer 14,customer14@shop.com,East,Stainless Water Bottle,Home,5,116.81,723.16,refunded,Total mismatch
+10070,2025-01-25,Bob Brown,bob.brown38@example.com,South,Merino Wool Socks,Clothing,16,86.56,1384.96,cancelled,Gift wrap requested
+10248,"Dec 30, 2024",Emma Davis,emma.davis47@example.com,South,Stainless Water Bottle,Home,12,36.43,437.16,completed,Expedited shipping
+10028,2024-02-11,David Wilson,david.wilson31@example.com,West,Gym Gloves,Sports,17,98.33,1671.61,cancelled,Expedited shipping
+10486,2024-06-10,Customer 9,customer9@shop.com,North,USB-C Hub,Electronics,7,120.39,777.9,cancelled,Total mismatch
+10468,2024-04-23,Emma Williams,emma.williams@test.com,East,Portable SSD,Electronics,eight,8.59,60.13,refunded,Quantity parsing error
+10043,2025-01-03,Iris Williams,iris.williams25@example.com,East,Jump Rope,Sports,14,101.22,1417.08,cancelled,Leave at door
+10379,2024-11-18,Jack Martin,jack.martin90@example.com,North,ML in Production,Books,4,200.43,801.72,cancelled,Gift wrap requested
+10061,2024-04-11,Jack Jones,jack.jones73@example.com,North,Foam Roller,Sports,4,210.66,842.64,cancelled,
+10464,2025-02-05,Carol Williams,carol.williams@test.com,West,Waterproof Backpack,Clothing,six,58.11,464.88,cancelled,Quantity parsing error
+10264,2024-12-22,Alice Wilson,alice.wilson83@example.com,West,Data Engineering Guide,Books,10,18.18,181.8,completed,
+10226,2024-03-14,Grace Brown,grace.brown33@example.com,West,Portable SSD,Electronics,14,290.49,4066.86,pending,Gift wrap requested
+10044,"Dec 06, 2024",Emma Taylor,emma.taylor27@example.com,West,Fleece Pullover,Clothing,19,93.78,1781.82,completed,Leave at door
+10474,2024-01-03,Emma Jones,emma.jones@test.com,East,Compression Shorts,Clothing,2 packs,53.09,477.81,completed,Quantity parsing error
+10324,2024-07-02,Iris Smith,iris.smith98@example.com,South,Running Jacket,Clothing,8,198.77,1590.16,cancelled,Gift wrap requested
+10175,2024-07-22,Carol Wilson,carol.wilson83@example.com,West,Yoga Mat,Sports,14,247.88,3470.32,completed,
+10105,2024-03-13,Alice Taylor,alice.taylor69@example.com,South,Silicone Spatula Set,Home,12,31.64,379.68,refunded,
+10312,2024-04-29,Carol Davis,carol.davis60@example.com,North,Merino Wool Socks,Clothing,19,37.15,705.85,completed,Expedited shipping
+10433,2025-01-31,Unknown Customer,,East,Silicone Spatula Set,Home,2,34.61,69.22,completed,Missing email
+10399,2024-01-24,Hank Smith,hank.smith68@example.com,North,LED Desk Lamp,Home,19,287.07,5454.33,pending,
+10432,2024-05-21,Unknown Customer,,East,Waterproof Backpack,Clothing,8,74.8,598.4,cancelled,Missing email
+10222,2024-04-29,Jack Wilson,jack.wilson74@example.com,South,USB-C Hub,Electronics,17,298.07,5067.19,pending,Call before delivery
+10209,2024-05-07,Frank Taylor,frank.taylor75@example.com,North,ML in Production,Books,8,136.78,1094.24,cancelled,
+10048,2024-12-01,Alice Evans,alice.evans32@example.com,North,Webcam HD,Electronics,8,56.88,455.04,refunded,
+10011,2024-09-25,Duplicate Entry,dup@example.com,North,Mechanical Keyboard,Electronics,5,23.97,119.85,refunded,Duplicate order_id
+10322,2025-02-10,Frank Martin,frank.martin65@example.com,North,Stainless Water Bottle,Home,16,165.63,2650.08,refunded,Expedited shipping
+10383,2024-03-17,Hank Taylor,hank.taylor34@example.com,North,Resistance Bands Set,Sports,4,271.9,1087.6,pending,Leave at door
+10241,2024-02-12,Iris Smith,iris.smith30@example.com,West,Stainless Water Bottle,Home,19,293.3,5572.7,completed,Gift wrap requested
+10335,2024-08-02,Bob Davis,bob.davis74@example.com,South,LED Desk Lamp,Home,13,108.61,1411.93,refunded,
+10234,2025-01-13,Carol Evans,carol.evans83@example.com,West,Cast Iron Pan,Home,12,54.93,659.16,refunded,
+10508,2024-09-03,Status Test 6,statustest6@example.com,South,Webcam HD,Electronics,5,50.24,251.2,Cancelled,Inconsistent status
+10158,2024-11-10,Iris Wilson,iris.wilson9@example.com,East,Fleece Pullover,Clothing,14,60.26,843.64,completed,Call before delivery
+10372,2024-03-07,Alice Smith,alice.smith69@example.com,West,LED Desk Lamp,Home,14,289.76,4056.64,refunded,Gift wrap requested
+10106,2024-08-20,Bob Brown,bob.brown61@example.com,East,Cloud Architecture,Books,13,247.6,3218.8,cancelled,
+10176,08/18/2024,Carol Moore,carol.moore65@example.com,West,Jump Rope,Sports,5,263.99,1319.95,pending,
+10201,2024-05-18,David Smith,david.smith86@example.com,East,Running Jacket,Clothing,20,223.56,4471.2,pending,Call before delivery
+10144,2025-01-05,Emma Moore,emma.moore17@example.com,South,Data Engineering Guide,Books,19,200.76,3814.44,cancelled,Call before delivery
+10299,2024-12-28,Carol Wilson,carol.wilson17@example.com,South,USB-C Hub,Electronics,16,286.13,4578.08,cancelled,
+10292,2024-11-03,Grace Taylor,grace.taylor83@example.com,East,Mechanical Keyboard,Electronics,7,157.73,1104.11,pending,
+10004,2024-03-20,Frank Martin,frank.martin34@example.com,South,Data Engineering Guide,Books,3,117.07,351.21,cancelled,
+10169,2024-11-05,Jack Williams,jack.williams68@example.com,South,Stainless Water Bottle,Home,12,135.96,1631.52,completed,Expedited shipping
+10196,2025-01-31,Hank Evans,hank.evans49@example.com,West,USB-C Hub,Electronics,17,66.16,1124.72,cancelled,Expedited shipping
+10295,2024-02-04,Iris Taylor,iris.taylor81@example.com,North,Python Cookbook,Books,2,277.15,554.3,refunded,
+10042,2024-01-01,Jack Wilson,jack.wilson85@example.com,South,ML in Production,Books,3,284.91,854.73,cancelled,
+10328,2024-11-10,Alice Smith,alice.smith19@example.com,South,Waterproof Backpack,Clothing,6,276.03,1656.18,cancelled,Call before delivery
+10258,2024-06-04,Hank Martin,hank.martin62@example.com,South,Python Cookbook,Books,14,237.77,3328.78,completed,Call before delivery
+10435,2025-01-07,Unknown Customer,,North,Portable SSD,Electronics,1,123.77,123.77,refunded,Missing email
+10445,2024-09-21,Unknown Customer,,East,Cast Iron Pan,Home,9,66.82,601.38,cancelled,Missing email
+10053,2024-04-15,Hank Smith,hank.smith46@example.com,east,Silicone Spatula Set,Home,1,257.73,257.73,refunded,Expedited shipping
+10308,2024-11-21,Bob Brown,bob.brown68@example.com,North,Data Engineering Guide,Books,13,255.45,3320.85,cancelled,Gift wrap requested
+10190,2025-02-10,Iris Smith,iris.smith6@example.com,East,Jump Rope,Sports,5,63.72,318.6,refunded,
+10012,2025-02-09,Iris Taylor,iris.taylor71@example.com,SOUTH,Resistance Bands Set,Sports,13,117.57,1528.41,refunded,
+10517,2025-02-18,Negative Test,negative@example.com,East,Cast Iron Pan,Home,3,-15.0,-45.0,completed,Negative value
+10296,2024-09-13,Emma Jones,emma.jones40@example.com,West,LED Desk Lamp,Home,3,193.95,581.85,pending,
+10088,2024-09-17,Grace Brown,grace.brown77@example.com,East,LED Desk Lamp,Home,16,76.9,1230.4,pending,Call before delivery
+10381,2025-02-02,Carol Smith,carol.smith71@example.com,East,Foam Roller,Sports,12,212.51,2550.12,cancelled,Leave at door
+10157,2024-08-22,Carol Taylor,carol.taylor55@example.com,North,Webcam HD,Electronics,20,163.13,3262.6,pending,
+10403,09/19/2024,David Martin,david.martin92@example.com,East,Jump Rope,Sports,18,191.61,3448.98,pending,Expedited shipping
+10019,"Jun 22, 2024",Bob Smith,bob.smith30@example.com,North,Gym Gloves,Sports,8,178.58,1428.64,completed,
+10476,2024-10-15,Emma Smith,emma.smith@test.com,West,Waterproof Backpack,Clothing,six units,96.32,770.56,refunded,Quantity parsing error
+10489,2024-04-02,Customer 12,customer12@shop.com,South,Foam Roller,Sports,2,146.95,454.17,refunded,Total mismatch
+10467,2024-01-03,Alice Jones,alice.jones@test.com,North,Compression Shorts,Clothing,one,92.96,650.72,completed,Quantity parsing error
+10471,2024-12-11,Carol Jones,carol.jones@test.com,North,Python Cookbook,Books,4 boxes,67.23,201.69,completed,Quantity parsing error
+10374,2024-06-08,Bob Smith,bob.smith39@example.com,South,Webcam HD,Electronics,17,178.65,3037.05,pending,Expedited shipping
+10414,2024-07-31,Frank Wilson,frank.wilson38@example.com,West,Mechanical Keyboard,Electronics,8,265.59,2124.72,cancelled,Gift wrap requested
+10205,2024-07-22,Frank Taylor,frank.taylor59@example.com,West,Waterproof Backpack,Clothing,2,7.73,15.46,completed,
+10419,2025-01-14,Alice Jones,alice.jones10@example.com,West,USB-C Hub,Electronics,1,140.47,140.47,cancelled,
+10413,2024-10-08,Iris Jones,iris.jones65@example.com,East,Mechanical Keyboard,Electronics,17,69.89,1188.13,pending,Gift wrap requested
+10364,2024-12-14,Grace Moore,grace.moore95@example.com,South,Webcam HD,Electronics,10,81.53,815.3,refunded,
+10427,2024-01-28,Bob Brown,bob.brown93@example.com,West,Resistance Bands Set,Sports,10,203.14,2031.4,cancelled,Call before delivery
+10466,2024-09-17,David Williams,david.williams@test.com,West,Cloud Architecture,Books,2 pieces,63.33,63.33,pending,Quantity parsing error
+10396,2025-01-23,Iris Evans,iris.evans48@example.com,South,Mechanical Keyboard,Electronics,12,249.81,2997.72,cancelled,
+10461,2024-10-05,Emma Smith,emma.smith@test.com,West,Python Cookbook,Books,3 units,5.52,5.52,completed,Quantity parsing error
+10397,2024-02-24,Bob Taylor,bob.taylor79@example.com,North,Compression Shorts,Clothing,5,247.43,1237.15,refunded,Gift wrap requested
+10384,2024-01-26,Grace Jones,grace.jones13@example.com,North,Running Jacket,Clothing,10,111.26,1112.6,cancelled,
+10514,2026-01-10,Future Customer,future@example.com,South,LED Desk Lamp,Home,2,54.19,108.38,pending,Future date
+10214,2024-06-16,Alice Davis,alice.davis17@example.com,West,USB-C Hub,Electronics,19,149.2,2834.8,refunded,Call before delivery
+10122,2024-10-14,Alice Taylor,alice.taylor77@example.com,East,Webcam HD,Electronics,12,262.71,3152.52,refunded,Expedited shipping
+10449,2025-01-03,Unknown Customer,,North,LED Desk Lamp,Home,8,39.5,316.0,pending,Missing email
+10087,2024-10-09,Carol Davis,carol.davis92@example.com,West,USB-C Hub,Electronics,4,141.12,564.48,completed,Expedited shipping
+10034,2024-01-02,Iris Smith,iris.smith15@example.com,East,Waterproof Backpack,Clothing,6,223.66,1341.96,refunded,
+10038,2025-02-07,Frank Taylor,frank.taylor30@example.com,North,Bamboo Cutting Board,Home,16,70.62,1129.92,refunded,Gift wrap requested
+10164,2024-07-16,Bob Moore,bob.moore11@example.com,East,Compression Shorts,Clothing,16,113.36,1813.76,cancelled,Leave at door
+10075,2024-06-01,David Brown,david.brown34@example.com,West,Cloud Architecture,Books,20,22.77,455.4,completed,
+10469,2024-09-23,David Smith,david.smith@test.com,East,Resistance Bands Set,Sports,12 units,94.84,284.52,refunded,Quantity parsing error
+10512,2025-08-22,Future Customer,future@example.com,East,Foam Roller,Sports,1,91.27,91.27,pending,Future date
+10215,2024-07-31,Alice Moore,alice.moore33@example.com,West,Resistance Bands Set,Sports,18,141.4,2545.2,cancelled,
+10475,2024-06-23,David Jones,david.jones@test.com,North,Jump Rope,Sports,three items,88.23,882.3,cancelled,Quantity parsing error
+10263,2024-06-27,Hank Jones,hank.jones57@example.com,East,ML in Production,Books,7,158.72,1111.04,cancelled,
+10313,2024-07-27,Emma Jones,emma.jones12@example.com,North,Jump Rope,Sports,7,138.31,968.17,refunded,Gift wrap requested
+10115,2024-05-15,Hank Davis,hank.davis47@example.com,North,Compression Shorts,Clothing,17,38.53,655.01,completed,Call before delivery
+10101,2024-05-20,David Martin,david.martin46@example.com,North,Resistance Bands Set,Sports,20,224.82,4496.4,cancelled,Gift wrap requested
+10013,2024-12-14,Carol Davis,carol.davis1@example.com,North,Jump Rope,Sports,11,37.91,417.01,refunded,
+10398,"Apr 06, 2024",Frank Jones,frank.jones97@example.com,North,Cast Iron Pan,Home,15,248.24,3723.6,pending,Leave at door
+10245,2024-01-28,Frank Smith,frank.smith82@example.com,North,Cast Iron Pan,Home,3,105.47,316.41,refunded,Expedited shipping
+10447,2024-03-25,Unknown Customer,,South,Portable SSD,Electronics,5,39.61,198.05,pending,Missing email
+10207,2024-11-27,Carol Martin,carol.martin82@example.com,East,Running Jacket,Clothing,11,238.27,2620.97,pending,Leave at door
+10039,2024-01-13,Frank Evans,frank.evans52@example.com,South,Stainless Water Bottle,Home,9,259.98,2339.82,cancelled,
+10487,2024-04-05,Customer 10,customer10@shop.com,East,Waterproof Backpack,Clothing,8,192.12,1454.0,pending,Total mismatch
+10139,2024-09-16,Emma Jones,emma.jones83@example.com,North,ML in Production,Books,15,16.09,241.35,cancelled,
+10483,2024-11-13,Customer 6,customer6@shop.com,East,Silicone Spatula Set,Home,5,103.25,918.78,cancelled,Total mismatch
+10408,2025-02-05,Iris Smith,iris.smith2@example.com,East,Webcam HD,Electronics,13,127.88,1662.44,cancelled,
+10386,2024-02-28,Grace Williams,grace.williams15@example.com,West,LED Desk Lamp,Home,9,251.53,2263.77,refunded,Gift wrap requested
+10351,2024-03-14,Hank Taylor,hank.taylor48@example.com,West,Webcam HD,Electronics,11,208.69,2295.59,completed,
+10014,2025-01-03,Iris Martin,iris.martin26@example.com,East,Foam Roller,Sports,17,274.22,4661.74,cancelled,Gift wrap requested
+10192,2024-07-20,Jack Taylor,jack.taylor61@example.com,East,Jump Rope,Sports,17,249.34,4238.78,refunded,
+10305,2025-02-15,Frank Jones,frank.jones71@example.com,North,Bamboo Cutting Board,Home,15,260.47,3907.05,cancelled,Leave at door
+10417,2024-09-20,Frank Evans,frank.evans11@example.com,West,Bamboo Cutting Board,Home,10,269.98,2699.8,pending,
+10003,2024-12-25,Carol Moore,carol.moore44@example.com,West,Compression Shorts,Clothing,19,87.06,1654.14,completed,Expedited shipping
+10155,2024-08-28,Carol Evans,carol.evans94@example.com,West,Resistance Bands Set,Sports,3,10.61,31.83,pending,Call before delivery
+10168,2025-02-04,Frank Moore,frank.moore73@example.com,West,USB-C Hub,Electronics,3,74.62,223.86,cancelled,
+10059,2024-11-14,Hank Taylor,hank.taylor99@example.com,South,Merino Wool Socks,Clothing,16,202.48,3239.68,pending,Expedited shipping
+10428,2024-09-06,Unknown Customer,,East,Python Cookbook,Books,4,24.01,96.04,completed,Missing email
+10316,2025-01-18,Bob Smith,bob.smith8@example.com,South,Webcam HD,Electronics,4,242.14,968.56,pending,Gift wrap requested
+10465,2024-06-25,Alice Smith,alice.smith@test.com,West,Running Jacket,Clothing,ten,76.04,608.32,pending,Quantity parsing error
+10090,2024-10-27,Iris Evans,iris.evans49@example.com,West,Compression Shorts,Clothing,18,147.88,2661.84,cancelled,Leave at door
+10280,2024-06-13,Grace Moore,grace.moore58@example.com,South,LED Desk Lamp,Home,5,175.33,876.65,cancelled,
+10015,2024-07-10,Alice Jones,alice.jones47@example.com,South,Gym Gloves,Sports,1,181.68,181.68,refunded,Expedited shipping
+10304,2024-05-07,Iris Smith,iris.smith23@example.com,West,SQL Performance Tips,Books,3,173.6,520.8,completed,Gift wrap requested
+10346,2024-12-12,David Brown,david.brown17@example.com,South,Webcam HD,Electronics,6,284.96,1709.76,pending,
+10488,2024-09-12,Customer 11,customer11@shop.com,West,Compression Shorts,Clothing,6,79.36,486.05,refunded,Total mismatch
+10347,2024-08-04,Frank Jones,frank.jones12@example.com,North,Cast Iron Pan,Home,5,251.05,1255.25,cancelled,Leave at door
+10333,2024-06-18,Frank Davis,frank.davis2@example.com,North,Waterproof Backpack,Clothing,11,54.53,599.83,completed,Expedited shipping
+10216,01/16/2025,Iris Smith,iris.smith9@example.com,South,Resistance Bands Set,Sports,2,129.99,259.98,completed,Leave at door
+10345,2024-08-31,Iris Martin,iris.martin67@example.com,South,Stainless Water Bottle,Home,3,121.46,364.38,completed,Call before delivery
+10253,05/06/2024,Emma Smith,emma.smith51@example.com,West,Gym Gloves,Sports,7,140.06,980.42,pending,Expedited shipping
+10229,2024-01-08,Grace Brown,grace.brown71@example.com,South,Running Jacket,Clothing,16,274.75,4396.0,pending,Expedited shipping
+10148,2024-01-20,Carol Martin,carol.martin22@example.com,East,Foam Roller,Sports,20,116.13,2322.6,pending,
+10180,2024-01-24,Hank Evans,hank.evans38@example.com,East,Fleece Pullover,Clothing,14,187.34,2622.76,completed,
+10238,2024-08-08,Jack Evans,jack.evans33@example.com,South,Wireless Headphones,Electronics,17,48.92,831.64,pending,Expedited shipping
+10451,2024-03-09,Unknown Customer,,North,Foam Roller,Sports,1,33.29,33.29,pending,Missing email
+10045,2025-02-06,Carol Jones,carol.jones37@example.com,East,LED Desk Lamp,Home,15,204.3,3064.5,refunded,Call before delivery
+10265,2024-12-12,Iris Moore,iris.moore60@example.com,South,Fleece Pullover,Clothing,6,167.81,1006.86,cancelled,Gift wrap requested
+10453,2024-02-13,Unknown Customer,,South,Silicone Spatula Set,Home,8,131.42,1051.36,pending,Missing email
+10084,2024-01-19,Iris Smith,iris.smith85@example.com,West,Mechanical Keyboard,Electronics,9,100.36,903.24,refunded,Call before delivery
+10515,2025-09-30,Future Customer,future@example.com,West,Fleece Pullover,Clothing,5,124.98,624.9,pending,Future date
+10020,2024-01-17,David Evans,david.evans17@example.com,East,Portable SSD,Electronics,8,87.15,697.2,refunded,
+10430,2024-12-21,Unknown Customer,,South,Gym Gloves,Sports,6,123.08,738.48,refunded,Missing email
+10056,2024-07-20,Alice Taylor,alice.taylor49@example.com,North,Webcam HD,Electronics,5,260.71,1303.55,pending,Expedited shipping
+10146,2024-12-09,David Wilson,david.wilson99@example.com,West,Jump Rope,Sports,1,111.96,111.96,pending,Leave at door
+10103,2024-07-05,David Williams,david.williams70@example.com,South,Mechanical Keyboard,Electronics,11,225.5,2480.5,pending,Expedited shipping
+10134,2024-02-10,Duplicate Entry,dup@example.com,West,Jump Rope,Sports,4,66.85,267.4,pending,Duplicate order_id
+10024,2024-11-29,David Moore,david.moore8@example.com,North,USB-C Hub,Electronics,6,124.89,749.34,refunded,Gift wrap requested
+10246,2025-02-05,Grace Williams,grace.williams88@example.com,West,Cast Iron Pan,Home,12,168.14,2017.68,refunded,Call before delivery
+10208,2025-02-27,Carol Williams,carol.williams62@example.com,West,Jump Rope,Sports,3,123.24,369.72,completed,Expedited shipping
+10066,2024-06-23,Bob Brown,bob.brown93@example.com,East,Jump Rope,Sports,18,7.99,143.82,pending,Leave at door
+10060,2024-03-26,Jack Moore,jack.moore51@example.com,North,Waterproof Backpack,Clothing,4,175.71,702.84,cancelled,
+10064,2024-08-11,David Davis,david.davis73@example.com,East,Python Cookbook,Books,3,87.28,261.84,refunded,Call before delivery
+10150,2024-06-07,Emma Moore,emma.moore65@example.com,West,Waterproof Backpack,Clothing,19,295.4,5612.6,refunded,Call before delivery
+10094,2024-06-22,Hank Evans,hank.evans5@example.com,West,Mechanical Keyboard,Electronics,18,117.1,2107.8,cancelled,Call before delivery
+10068,2024-05-04,Grace Evans,grace.evans43@example.com,East,Jump Rope,Sports,16,168.27,2692.32,cancelled,Expedited shipping
+10380,2024-08-02,Hank Brown,hank.brown78@example.com,North,Gym Gloves,Sports,4,88.4,353.6,completed,Gift wrap requested
+10277,2025-02-19,David Smith,david.smith73@example.com,East,Yoga Mat,Sports,6,186.76,1120.56,pending,Expedited shipping
+10289,2024-03-11,Jack Williams,jack.williams57@example.com,West,Merino Wool Socks,Clothing,3,161.49,484.47,completed,Expedited shipping
+10118,2024-11-07,Grace Martin,grace.martin68@example.com,South,USB-C Hub,Electronics,9,189.17,1702.53,cancelled,Expedited shipping
+10506,2024-03-10,Status Test 4,statustest4@example.com,South,Gym Gloves,Sports,8,79.42,635.36,done,Inconsistent status
+10025,2024-07-13,Carol Brown,carol.brown38@example.com,North,Stainless Water Bottle,Home,15,89.15,1337.25,refunded,Gift wrap requested
+10301,2024-10-22,Jack Williams,jack.williams48@example.com,North,LED Desk Lamp,Home,17,111.23,1890.91,refunded,Gift wrap requested
+10369,"Dec 14, 2024",Carol Brown,carol.brown44@example.com,West,Jump Rope,Sports,14,20.95,293.3,pending,Leave at door
+10147,2024-04-08,Iris Evans,iris.evans95@example.com,South,Merino Wool Socks,Clothing,3,92.26,276.78,completed,Call before delivery
+10143,2024-07-28,Iris Moore,iris.moore37@example.com,East,Resistance Bands Set,Sports,11,24.44,268.84,completed,Expedited shipping
+10262,2025-01-30,Bob Jones,bob.jones94@example.com,South,Data Engineering Guide,Books,16,35.84,573.44,refunded,Gift wrap requested
+10456,2024-04-27,Unknown Customer,,West,Cast Iron Pan,Home,2,12.32,24.64,refunded,Missing email
+10071,2024-07-03,Alice Evans,alice.evans38@example.com,South,Data Engineering Guide,Books,18,42.34,762.12,completed,
+10239,2024-05-16,David Taylor,david.taylor88@example.com,West,Mechanical Keyboard,Electronics,13,140.4,1825.2,pending,
+10177,2025-03-01,David Wilson,david.wilson67@example.com,North,Foam Roller,Sports,10,53.57,535.7,cancelled,Expedited shipping
+10211,2024-12-17,Carol Davis,carol.davis20@example.com,East,Mechanical Keyboard,Electronics,12,186.31,2235.72,pending,Leave at door
+10294,2024-03-08,Hank Jones,hank.jones3@example.com,West,Yoga Mat,Sports,12,166.17,1994.04,pending,Call before delivery
+10006,2024-12-26,Bob Moore,bob.moore36@example.com,North,USB-C Hub,Electronics,10,295.63,2956.3,pending,Leave at door
+10423,2024-07-14,Grace Evans,grace.evans38@example.com,West,Webcam HD,Electronics,6,162.37,974.22,pending,
+10220,2024-03-20,Jack Smith,jack.smith31@example.com,East,Running Jacket,Clothing,2,243.79,487.58,refunded,Gift wrap requested
+10285,2024-11-28,Bob Wilson,bob.wilson86@example.com,East,Waterproof Backpack,Clothing,3,198.1,594.3,cancelled,
+10344,2024-06-25,Iris Moore,iris.moore69@example.com,West,Foam Roller,Sports,18,22.99,413.82,refunded,
+10077,2024-08-28,Bob Brown,bob.brown34@example.com,East,USB-C Hub,Electronics,10,213.54,2135.4,refunded,
+10002,2024-01-17,Iris Brown,iris.brown92@example.com,North,USB-C Hub,Electronics,8,154.07,1232.56,completed,
+10078,10/28/2024,Emma Williams,emma.williams10@example.com,NORTH,Bamboo Cutting Board,Home,18,71.32,1283.76,pending,
+10228,2024-11-05,Hank Brown,hank.brown43@example.com,North,USB-C Hub,Electronics,19,218.66,4154.54,pending,Expedited shipping
+10340,2024-07-20,Emma Martin,emma.martin62@example.com,West,Running Jacket,Clothing,12,6.13,73.56,completed,Gift wrap requested
+10133,2024-07-26,Carol Martin,carol.martin59@example.com,West,Data Engineering Guide,Books,13,11.15,144.95,cancelled,
+10450,2024-11-27,Unknown Customer,,West,USB-C Hub,Electronics,1,27.9,27.9,pending,Missing email
+10472,2024-06-29,Alice Williams,alice.williams@test.com,West,Silicone Spatula Set,Home,nine,24.03,24.03,completed,Quantity parsing error
+10073,2024-05-09,Carol Williams,carol.williams73@example.com,West,Wireless Headphones,Electronics,13,150.06,1950.78,completed,Expedited shipping
+10315,2024-07-01,Alice Moore,alice.moore58@example.com,West,Resistance Bands Set,Sports,10,81.75,817.5,pending,Call before delivery
+10286,2024-12-29,Duplicate Entry,dup@example.com,East,Yoga Mat,Sports,3,89.89,269.67,cancelled,Duplicate order_id
+10415,2025-01-20,David Martin,david.martin80@example.com,West,Resistance Bands Set,Sports,4,202.33,809.32,refunded,Gift wrap requested
+10204,2025-01-28,Carol Moore,carol.moore23@example.com,North,Foam Roller,Sports,18,222.91,4012.38,completed,
+10230,2025-02-01,Emma Wilson,emma.wilson66@example.com,East,LED Desk Lamp,Home,18,196.37,3534.66,cancelled,Leave at door
+10232,2024-03-15,Emma Williams,emma.williams26@example.com,North,Cloud Architecture,Books,19,175.84,3340.96,refunded,Expedited shipping
+10319,2025-02-24,Frank Brown,frank.brown24@example.com,West,Bamboo Cutting Board,Home,13,206.54,2685.02,pending,Expedited shipping
+10131,2024-01-04,Iris Evans,iris.evans86@example.com,West,Cast Iron Pan,Home,5,117.16,585.8,pending,Expedited shipping
+10193,2024-07-07,Jack Davis,jack.davis34@example.com,East,Webcam HD,Electronics,19,95.76,1819.44,completed,
+10110,2024-12-19,Bob Wilson,bob.wilson70@example.com,East,Compression Shorts,Clothing,15,285.4,4281.0,cancelled,
+10124,2024-07-07,Jack Taylor,jack.taylor4@example.com,North,Cloud Architecture,Books,8,243.12,1944.96,completed,Gift wrap requested
+10348,2024-10-11,Jack Martin,jack.martin67@example.com,West,Jump Rope,Sports,9,158.3,1424.7,completed,Leave at door
+10221,2024-02-04,David Smith,david.smith52@example.com,North,Resistance Bands Set,Sports,15,181.34,2720.1,completed,Leave at door
+10212,2025-01-17,David Martin,david.martin11@example.com,East,Silicone Spatula Set,Home,16,228.41,3654.56,pending,Call before delivery
+10441,2024-04-28,Unknown Customer,,North,SQL Performance Tips,Books,4,15.99,63.96,pending,Missing email
+10460,2025-02-15,Carol Williams,carol.williams@test.com,North,Cast Iron Pan,Home,1 unit,29.18,116.72,completed,Quantity parsing error
+10162,2025-02-09,Emma Smith,emma.smith97@example.com,South,Mechanical Keyboard,Electronics,10,157.03,1570.3,refunded,
+10181,2024-06-03,Carol Davis,carol.davis54@example.com,West,Compression Shorts,Clothing,10,138.79,1387.9,completed,Leave at door
+10177,2024-02-18,Duplicate Entry,dup@example.com,North,Silicone Spatula Set,Home,1,12.37,12.37,refunded,Duplicate order_id
+10274,2024-10-02,Iris Evans,iris.evans15@example.com,south,Compression Shorts,Clothing,19,224.04,4256.76,refunded,Call before delivery
+10437,2024-11-30,Unknown Customer,,South,ML in Production,Books,4,134.8,539.2,cancelled,Missing email
+10173,2024-05-28,David Williams,david.williams31@example.com,East,Merino Wool Socks,Clothing,12,155.08,1860.96,completed,Leave at door
+10259,2024-07-24,Bob Brown,bob.brown85@example.com,West,Resistance Bands Set,Sports,12,211.98,2543.76,completed,
+10206,2024-10-05,Frank Williams,frank.williams94@example.com,West,Fleece Pullover,Clothing,15,85.48,1282.2,completed,Leave at door
+10093,2024-08-13,Carol Jones,carol.jones61@example.com,North,Yoga Mat,Sports,1,218.11,218.11,refunded,Expedited shipping
+10458,2025-02-05,David Williams,david.williams@test.com,North,Webcam HD,Electronics,two,67.64,676.4,completed,Quantity parsing error
+10054,2025-01-20,Hank Brown,hank.brown35@example.com,West,Silicone Spatula Set,Home,18,240.95,4337.1,pending,Leave at door
+10219,2024-01-02,David Brown,david.brown59@example.com,North,ML in Production,Books,18,130.11,2341.98,refunded,Expedited shipping
+10235,2024-09-25,Bob Williams,bob.williams2@example.com,North,Wireless Headphones,Electronics,1,126.65,126.65,pending,Gift wrap requested
+10452,2024-09-21,Unknown Customer,,West,Gym Gloves,Sports,1,132.99,132.99,cancelled,Missing email
+10334,2024-04-17,Alice Moore,alice.moore57@example.com,South,Mechanical Keyboard,Electronics,9,237.16,2134.44,completed,
+10309,2024-08-02,Iris Moore,iris.moore90@example.com,West,USB-C Hub,Electronics,9,32.44,291.96,pending,Expedited shipping
+10288,2024-12-21,Bob Wilson,bob.wilson48@example.com,South,Bamboo Cutting Board,Home,8,118.0,944.0,completed,Expedited shipping
+10310,2024-08-22,Bob Martin,bob.martin73@example.com,North,Resistance Bands Set,Sports,17,44.39,754.63,refunded,
+10337,2024-02-23,Iris Jones,iris.jones44@example.com,North,Python Cookbook,Books,13,52.47,682.11,completed,Call before delivery
+10438,2024-03-09,Unknown Customer,,West,Gym Gloves,Sports,2,65.55,131.1,completed,Missing email
+10326,2024-12-24,Hank Evans,hank.evans40@example.com,East,Gym Gloves,Sports,5,171.11,855.55,pending,Gift wrap requested
+10332,2024-12-25,Jack Jones,jack.jones64@example.com,West,Resistance Bands Set,Sports,6,182.7,1096.2,pending,Gift wrap requested
+10356,2025-02-25,Frank Davis,frank.davis77@example.com,West,Yoga Mat,Sports,4,205.94,823.76,pending,Leave at door
+10504,2024-03-08,Status Test 2,statustest2@example.com,South,Wireless Headphones,Electronics,6,104.64,627.84,completed,Inconsistent status
+10519,2024-02-26,Negative Test,negative@example.com,West,Yoga Mat,Sports,5,-25.5,-127.5,completed,Negative value
+10119,2024-08-20,Grace Davis,grace.davis30@example.com,West,Wireless Headphones,Electronics,18,217.64,3917.52,pending,Leave at door
+10052,2024-04-28,Iris Davis,iris.davis54@example.com,West,Merino Wool Socks,Clothing,3,127.38,382.14,cancelled,
+10343,2024-05-14,Carol Jones,carol.jones11@example.com,West,Stainless Water Bottle,Home,8,251.93,2015.44,completed,
+10266,2025-02-12,Hank Martin,hank.martin55@example.com,West,Merino Wool Socks,Clothing,14,121.69,1703.66,pending,Leave at door
+10111,2024-07-02,Bob Brown,bob.brown83@example.com,North,Stainless Water Bottle,Home,7,290.61,2034.27,refunded,
+10040,2024-10-01,Alice Jones,alice.jones77@example.com,East,Wireless Headphones,Electronics,9,57.68,519.12,cancelled,Leave at door
+10156,2024-09-27,David Moore,david.moore82@example.com,West,Mechanical Keyboard,Electronics,8,93.84,750.72,completed,Call before delivery
+10363,2024-11-29,Jack Moore,jack.moore85@example.com,East,Merino Wool Socks,Clothing,17,230.81,3923.77,completed,Expedited shipping
+10401,2024-02-23,Grace Martin,grace.martin89@example.com,West,Gym Gloves,Sports,11,153.71,1690.81,refunded,Gift wrap requested
+10271,2024-09-06,Frank Davis,frank.davis80@example.com,South,Foam Roller,Sports,16,90.2,1443.2,pending,
+10137,2024-02-08,Jack Martin,jack.martin42@example.com,South,LED Desk Lamp,Home,19,229.16,4354.04,refunded,
+10030,2024-02-21,Bob Brown,bob.brown48@example.com,North,Foam Roller,Sports,17,83.23,1414.91,cancelled,Expedited shipping
+10189,2024-07-16,Carol Jones,carol.jones51@example.com,West,Jump Rope,Sports,20,205.71,4114.2,completed,Expedited shipping
+10213,2024-08-16,Jack Evans,jack.evans20@example.com,East,Portable SSD,Electronics,4,23.22,92.88,pending,Gift wrap requested
+10416,2024-01-21,Alice Evans,alice.evans99@example.com,East,Bamboo Cutting Board,Home,13,80.69,1048.97,cancelled,Expedited shipping
+10470,2024-04-13,Emma Smith,emma.smith@test.com,East,Running Jacket,Clothing,seven,79.48,715.32,pending,Quantity parsing error
+10032,2024-03-09,Jack Brown,jack.brown92@example.com,East,Wireless Headphones,Electronics,18,50.86,915.48,cancelled,Expedited shipping
+10385,2024-01-05,Bob Wilson,bob.wilson44@example.com,South,Waterproof Backpack,Clothing,12,268.88,3226.56,cancelled,Gift wrap requested
+10041,2024-06-25,Emma Smith,emma.smith91@example.com,East,Silicone Spatula Set,Home,17,39.11,664.87,pending,Leave at door
+10252,2024-09-09,Hank Jones,hank.jones47@example.com,South,USB-C Hub,Electronics,14,86.41,1209.74,cancelled,Expedited shipping
+10490,2024-07-14,Customer 13,customer13@shop.com,South,Merino Wool Socks,Clothing,8,163.08,951.85,refunded,Total mismatch
+10510,2025-01-23,Status Test 8,statustest8@example.com,South,SQL Performance Tips,Books,8,68.86,550.88,Done,Inconsistent status
+10037,2024-03-20,Grace Brown,grace.brown35@example.com,South,Merino Wool Socks,Clothing,14,12.31,172.34,cancelled,Gift wrap requested
+10311,2024-08-10,Frank Wilson,frank.wilson58@example.com,South,Waterproof Backpack,Clothing,9,256.01,2304.09,refunded,Expedited shipping
+10114,2024-02-26,Jack Wilson,jack.wilson3@example.com,North,Running Jacket,Clothing,12,238.04,2856.48,pending,Gift wrap requested
+10481,2024-04-27,Customer 4,customer4@shop.com,South,Fleece Pullover,Clothing,6,39.64,151.91,completed,Total mismatch
+10026,2024-01-30,Alice Evans,alice.evans11@example.com,Northern Region,Data Engineering Guide,Books,2,177.33,354.66,pending,Gift wrap requested
+10132,2024-02-06,Frank Martin,frank.martin55@example.com,West,Webcam HD,Electronics,1,140.62,140.62,completed,Call before delivery
+10303,2024-08-29,Iris Moore,iris.moore29@example.com,East,Cast Iron Pan,Home,6,279.68,1678.08,completed,Expedited shipping
+10320,2024-05-23,Emma Davis,emma.davis53@example.com,West,Running Jacket,Clothing,20,187.65,3753.0,pending,Call before delivery
+10270,2024-02-29,Jack Moore,jack.moore55@example.com,South,Python Cookbook,Books,17,119.59,2033.03,pending,Gift wrap requested
+10393,2025-02-14,Alice Jones,alice.jones52@example.com,West,Webcam HD,Electronics,15,98.23,1473.45,refunded,Leave at door
+10507,2024-11-21,Status Test 5,statustest5@example.com,West,Gym Gloves,Sports,5,109.98,549.9,PENDING,Inconsistent status
+10293,2025-02-05,Iris Smith,iris.smith47@example.com,South,LED Desk Lamp,Home,4,76.12,304.48,completed,Expedited shipping
+10336,2025-01-23,Emma Smith,emma.smith41@example.com,South,Compression Shorts,Clothing,3,240.75,722.25,completed,Expedited shipping
+10051,2024-05-20,Iris Jones,iris.jones18@example.com,West,Mechanical Keyboard,Electronics,8,85.15,681.2,cancelled,Gift wrap requested
+10409,2024-05-08,Jack Evans,jack.evans95@example.com,South,Yoga Mat,Sports,8,273.88,2191.04,cancelled,Call before delivery
+10400,2024-01-25,Jack Williams,jack.williams94@example.com,West,Yoga Mat,Sports,17,235.41,4001.97,pending,Gift wrap requested
+10421,"Jul 26, 2024",Jack Jones,jack.jones97@example.com,West,Data Engineering Guide,Books,13,203.62,2647.06,completed,
+10104,2024-09-28,Frank Jones,frank.jones60@example.com,East,Waterproof Backpack,Clothing,16,290.37,4645.92,cancelled,
+10017,2024-03-06,David Evans,david.evans97@example.com,West,Foam Roller,Sports,9,160.66,1445.94,refunded,
+10092,2024-12-27,Iris Martin,iris.martin43@example.com,West,Cast Iron Pan,Home,16,289.61,4633.76,pending,
+10067,2024-09-07,Emma Brown,emma.brown52@example.com,South,LED Desk Lamp,Home,15,238.91,3583.65,completed,
+10023,2024-08-17,Hank Evans,hank.evans13@example.com,South,Cast Iron Pan,Home,9,141.47,1273.23,completed,
+10035,2024-12-19,Grace Williams,grace.williams6@example.com,South,Resistance Bands Set,Sports,12,176.83,2121.96,pending,Expedited shipping
+10359,2025-02-03,David Taylor,david.taylor78@example.com,North,Cast Iron Pan,Home,6,182.33,1093.98,completed,Expedited shipping
+10268,2024-02-28,Jack Jones,jack.jones45@example.com,East,Silicone Spatula Set,Home,11,181.1,1992.1,refunded,Expedited shipping
+10050,2024-08-16,Iris Davis,iris.davis81@example.com,South,LED Desk Lamp,Home,9,226.77,2040.93,cancelled,Gift wrap requested
+10057,2024-04-18,Emma Jones,emma.jones61@example.com,West,SQL Performance Tips,Books,13,87.08,1132.04,refunded,
+10361,2025-02-26,Iris Martin,iris.martin78@example.com,West,Resistance Bands Set,Sports,1,155.89,155.89,cancelled,Expedited shipping
+10329,2024-12-26,Grace Martin,grace.martin13@example.com,South,Portable SSD,Electronics,12,288.36,3460.32,cancelled,Expedited shipping
+10210,2024-10-20,Hank Taylor,hank.taylor21@example.com,North,SQL Performance Tips,Books,8,23.33,186.64,completed,Leave at door
+10387,2024-12-22,Jack Davis,jack.davis24@example.com,North,Running Jacket,Clothing,14,273.8,3833.2,refunded,Call before delivery
+10145,2024-12-28,Carol Evans,carol.evans12@example.com,EAST,Cloud Architecture,Books,13,194.82,2532.66,cancelled,
+10314,2025-02-17,Carol Jones,carol.jones92@example.com,East,Resistance Bands Set,Sports,7,251.59,1761.13,cancelled,Gift wrap requested
+10511,2025-06-15,Future Customer,future@example.com,West,Stainless Water Bottle,Home,1,119.56,119.56,pending,Future date
+10283,2024-05-17,Frank Smith,frank.smith6@example.com,East,SQL Performance Tips,Books,18,175.48,3158.64,refunded,
+10255,2024-04-12,Hank Martin,hank.martin32@example.com,West,Python Cookbook,Books,13,290.76,3779.88,cancelled,Expedited shipping
+10350,2024-10-01,Alice Williams,alice.williams36@example.com,East,Stainless Water Bottle,Home,13,198.16,2576.08,refunded,Leave at door
+10269,2024-08-22,Frank Jones,frank.jones31@example.com,South,Cloud Architecture,Books,19,30.0,570.0,pending,Expedited shipping
+10392,2024-05-22,David Jones,david.jones59@example.com,North,Foam Roller,Sports,18,194.77,3505.86,refunded,Leave at door
+10199,"Feb 11, 2025",Grace Wilson,grace.wilson99@example.com,East,Data Engineering Guide,Books,19,204.6,3887.4,refunded,Gift wrap requested
+10276,2024-02-22,Hank Jones,hank.jones31@example.com,South,Data Engineering Guide,Books,15,82.53,1237.95,completed,Gift wrap requested
+10338,2024-11-10,Carol Smith,carol.smith13@example.com,West,Webcam HD,Electronics,6,184.15,1104.9,refunded,Expedited shipping
+10033,2024-04-14,Bob Moore,bob.moore36@example.com,East,Yoga Mat,Sports,9,272.07,2448.63,completed,
+10165,2024-11-04,Emma Taylor,emma.taylor58@example.com,South,Jump Rope,Sports,11,35.27,387.97,cancelled,Call before delivery
+10123,2024-06-29,David Jones,david.jones45@example.com,North,Gym Gloves,Sports,7,50.64,354.48,refunded,Call before delivery
+10365,2024-10-25,Frank Evans,frank.evans39@example.com,South,Python Cookbook,Books,18,193.3,3479.4,refunded,Gift wrap requested
+10187,2024-12-10,Carol Taylor,carol.taylor94@example.com,West,Cloud Architecture,Books,1,254.91,254.91,refunded,Expedited shipping
+10318,2024-11-26,Alice Williams,alice.williams74@example.com,West,Running Jacket,Clothing,11,41.14,452.54,refunded,Leave at door
+10010,2024-08-22,Jack Moore,jack.moore75@example.com,north,Python Cookbook,Books,8,224.76,1798.08,cancelled,Leave at door
+10095,2024-02-05,Bob Davis,bob.davis22@example.com,South,Python Cookbook,Books,3,133.02,399.06,completed,
+10195,2024-12-24,Grace Brown,grace.brown53@example.com,North,Running Jacket,Clothing,15,97.54,1463.1,pending,Call before delivery
+10260,2024-06-30,Frank Moore,frank.moore14@example.com,South,Resistance Bands Set,Sports,19,295.15,5607.85,refunded,
+10473,2024-05-25,David Williams,david.williams@test.com,East,SQL Performance Tips,Books,fifteen,26.5,106.0,refunded,Quantity parsing error
+10001,2024-11-23,Iris Jones,iris.jones76@example.com,North,Mechanical Keyboard,Electronics,8,70.84,566.72,completed,Leave at door
+10233,2024-04-27,Emma Davis,emma.davis93@example.com,West,Foam Roller,Sports,16,167.43,2678.88,cancelled,
+10188,2025-01-26,Frank Evans,frank.evans37@example.com,West,Data Engineering Guide,Books,13,20.09,261.17,pending,
+10440,2024-04-01,Unknown Customer,,South,Stainless Water Bottle,Home,1,40.63,40.63,refunded,Missing email
+10135,2025-01-16,Iris Evans,iris.evans25@example.com,East,Waterproof Backpack,Clothing,6,27.53,165.18,completed,Expedited shipping
+10152,2024-12-30,Grace Jones,grace.jones29@example.com,North,Data Engineering Guide,Books,6,85.47,512.82,pending,Leave at door
+10231,2024-08-26,Alice Martin,alice.martin29@example.com,North,Stainless Water Bottle,Home,7,114.35,800.45,refunded,
+10442,2024-09-22,Unknown Customer,,East,LED Desk Lamp,Home,8,133.42,1067.36,completed,Missing email
+10272,2024-07-02,Grace Davis,grace.davis54@example.com,North,Cast Iron Pan,Home,7,245.48,1718.36,refunded,
+10036,2024-07-05,Iris Moore,iris.moore80@example.com,North,Python Cookbook,Books,8,201.74,1613.92,cancelled,
+10083,2024-06-19,Emma Moore,emma.moore98@example.com,East,USB-C Hub,Electronics,11,126.43,1390.73,refunded,Call before delivery
+10284,2024-11-16,Grace Brown,grace.brown89@example.com,West,Wireless Headphones,Electronics,6,135.17,811.02,completed,Gift wrap requested
+10307,2025-01-30,Alice Brown,alice.brown70@example.com,South,Foam Roller,Sports,5,6.88,34.4,refunded,Expedited shipping
+10141,2024-06-13,Bob Evans,bob.evans83@example.com,West,Foam Roller,Sports,2,137.9,275.8,cancelled,Gift wrap requested
+10240,2024-11-30,Alice Smith,alice.smith90@example.com,North,Webcam HD,Electronics,13,116.26,1511.38,refunded,Gift wrap requested
+10375,2024-08-21,Frank Brown,frank.brown22@example.com,East,Cast Iron Pan,Home,11,298.85,3287.35,refunded,Leave at door
+10484,2024-07-22,Customer 7,customer7@shop.com,South,Foam Roller,Sports,1,109.89,115.4,completed,Total mismatch
+10179,2024-11-24,Jack Smith,jack.smith4@example.com,South,Gym Gloves,Sports,5,55.5,277.5,cancelled,
+10279,2024-12-13,Carol Brown,carol.brown19@example.com,North,Compression Shorts,Clothing,2,297.77,595.54,pending,
+10096,2024-06-02,Grace Williams,grace.williams32@example.com,Southern Region,Mechanical Keyboard,Electronics,2,91.54,183.08,cancelled,Call before delivery
+10291,2024-10-28,Emma Jones,emma.jones32@example.com,West,ML in Production,Books,11,238.36,2621.96,pending,Call before delivery
+10098,2024-03-14,Hank Taylor,hank.taylor87@example.com,South,Stainless Water Bottle,Home,15,80.32,1204.8,completed,Call before delivery
+10251,2025-01-06,Carol Taylor,carol.taylor39@example.com,South,Gym Gloves,Sports,6,207.16,1242.96,pending,Expedited shipping
+10357,2024-03-31,Bob Taylor,bob.taylor4@example.com,West,Gym Gloves,Sports,12,106.55,1278.6,cancelled,Leave at door
+10278,2024-09-29,Emma Martin,emma.martin35@example.com,East,Gym Gloves,Sports,6,100.47,602.82,cancelled,Call before delivery
+10151,2024-08-02,Hank Wilson,hank.wilson71@example.com,South,Fleece Pullover,Clothing,5,262.53,1312.65,completed,
+10287,2024-02-09,Alice Wilson,alice.wilson16@example.com,South,Foam Roller,Sports,17,205.59,3495.03,completed,Leave at door
+10411,2024-03-02,Carol Martin,carol.martin33@example.com,West,Webcam HD,Electronics,9,169.19,1522.71,pending,
+10362,2024-06-01,Emma Taylor,emma.taylor84@example.com,North,Bamboo Cutting Board,Home,11,296.56,3262.16,cancelled,
+10249,2024-02-22,Bob Smith,bob.smith12@example.com,South,USB-C Hub,Electronics,14,137.4,1923.6,refunded,Expedited shipping
+10021,2024-10-19,Grace Wilson,grace.wilson55@example.com,West,Compression Shorts,Clothing,14,61.17,856.38,completed,Leave at door
+10129,2024-02-28,Iris Taylor,iris.taylor6@example.com,East,Bamboo Cutting Board,Home,10,205.07,2050.7,refunded,Gift wrap requested
+10069,2024-12-25,Frank Jones,frank.jones96@example.com,West,SQL Performance Tips,Books,9,73.01,657.09,pending,Call before delivery
+10371,2024-01-30,Jack Williams,jack.williams63@example.com,North,Stainless Water Bottle,Home,7,229.54,1606.78,pending,
+10184,2024-05-28,Frank Martin,frank.martin93@example.com,West,Yoga Mat,Sports,8,288.98,2311.84,pending,Expedited shipping
+10194,2025-02-04,Carol Brown,carol.brown5@example.com,South,Portable SSD,Electronics,16,55.3,884.8,refunded,Call before delivery
+10444,2024-10-23,Unknown Customer,,South,LED Desk Lamp,Home,6,92.28,553.68,completed,Missing email
+10011,2024-07-04,Bob Williams,bob.williams81@example.com,South,Fleece Pullover,Clothing,16,31.82,509.12,completed,Gift wrap requested
+10099,2024-03-21,Emma Davis,emma.davis39@example.com,North,Stainless Water Bottle,Home,19,93.25,1771.75,refunded,Gift wrap requested
+10376,2024-01-10,Bob Wilson,bob.wilson92@example.com,South,Merino Wool Socks,Clothing,7,221.55,1550.85,pending,
+10225,08/01/2024,David Brown,david.brown39@example.com,West,Waterproof Backpack,Clothing,13,59.24,770.12,refunded,
+10178,"Feb 10, 2024",Jack Evans,jack.evans12@example.com,East,Fleece Pullover,Clothing,9,41.92,377.28,cancelled,Call before delivery
+10388,2024-07-13,Bob Moore,bob.moore57@example.com,East,Resistance Bands Set,Sports,5,147.5,737.5,refunded,
+10426,2024-03-13,Bob Williams,bob.williams86@example.com,South,Merino Wool Socks,Clothing,20,251.24,5024.8,pending,Call before delivery
+10404,2024-12-17,Bob Wilson,bob.wilson72@example.com,East,Merino Wool Socks,Clothing,17,165.03,2805.51,cancelled,Leave at door
+10286,2024-03-25,Bob Smith,bob.smith28@example.com,North,Stainless Water Bottle,Home,8,131.62,1052.96,completed,Leave at door
+10163,2024-04-07,Grace Moore,grace.moore96@example.com,East,Data Engineering Guide,Books,11,85.6,941.6,cancelled,Leave at door
+10120,06/22/2024,Emma Wilson,emma.wilson20@example.com,West,LED Desk Lamp,Home,4,97.2,388.8,cancelled,
+10250,2024-10-10,Emma Moore,emma.moore50@example.com,North,Gym Gloves,Sports,11,259.79,2857.69,completed,
+10065,2024-12-08,Hank Brown,hank.brown46@example.com,WEST,Data Engineering Guide,Books,16,256.02,4096.32,pending,Expedited shipping
+10055,2024-09-05,Carol Martin,carol.martin69@example.com,North,Stainless Water Bottle,Home,13,218.63,2842.19,refunded,
+10406,2024-12-09,Carol Smith,carol.smith89@example.com,North,Waterproof Backpack,Clothing,6,295.13,1770.78,cancelled,Expedited shipping
+10275,2024-02-28,Hank Evans,hank.evans28@example.com,East,Jump Rope,Sports,18,247.66,4457.88,completed,Leave at door
+10360,2024-12-30,Hank Taylor,hank.taylor87@example.com,East,LED Desk Lamp,Home,12,140.4,1684.8,pending,Call before delivery
+10079,"Mar 25, 2024",Emma Moore,emma.moore35@example.com,East,Gym Gloves,Sports,10,134.55,1345.5,refunded,Call before delivery
+10331,2024-12-21,Carol Williams,carol.williams94@example.com,East,Fleece Pullover,Clothing,6,116.62,699.72,cancelled,
+10183,2024-09-20,David Williams,david.williams13@example.com,North,Python Cookbook,Books,15,41.14,617.1,refunded,
+10429,2024-04-09,Unknown Customer,,East,LED Desk Lamp,Home,6,96.29,577.74,cancelled,Missing email
+10031,2024-03-21,Iris Taylor,iris.taylor85@example.com,West,Jump Rope,Sports,20,295.23,5904.6,completed,
+10321,2024-09-02,Iris Brown,iris.brown81@example.com,North,Mechanical Keyboard,Electronics,13,45.48,591.24,pending,Call before delivery
+10389,2024-02-02,Frank Evans,frank.evans67@example.com,East,Data Engineering Guide,Books,17,231.41,3933.97,pending,
+10174,2024-01-14,Jack Jones,jack.jones9@example.com,East,Gym Gloves,Sports,12,142.88,1714.56,pending,Expedited shipping
+10317,2024-03-07,Bob Smith,bob.smith9@example.com,South,Stainless Water Bottle,Home,3,176.78,530.34,cancelled,Gift wrap requested
+10352,2024-06-21,David Williams,david.williams39@example.com,East,SQL Performance Tips,Books,16,258.17,4130.72,completed,
+10047,08/31/2024,Hank Moore,hank.moore32@example.com,North,LED Desk Lamp,Home,19,62.36,1184.84,refunded,Gift wrap requested
+10256,2024-07-11,Jack Evans,jack.evans24@example.com,East,Stainless Water Bottle,Home,4,279.95,1119.8,pending,
+10081,2024-02-16,Jack Smith,jack.smith98@example.com,South,Gym Gloves,Sports,1,299.86,299.86,cancelled,Gift wrap requested
+10505,2024-06-15,Status Test 3,statustest3@example.com,West,Silicone Spatula Set,Home,5,70.34,351.7,Complete,Inconsistent status
+10046,2024-12-05,Carol Smith,carol.smith6@example.com,East,USB-C Hub,Electronics,10,71.27,712.7,pending,Gift wrap requested
+10172,2025-02-03,Duplicate Entry,dup@example.com,East,SQL Performance Tips,Books,5,53.87,269.35,refunded,Duplicate order_id
+10191,2024-03-11,Frank Martin,frank.martin41@example.com,East,Silicone Spatula Set,Home,15,48.94,734.1,pending,Gift wrap requested
+10080,2024-10-03,Frank Martin,frank.martin33@example.com,West,Bamboo Cutting Board,Home,20,16.76,335.2,refunded,
+10306,2024-01-05,Hank Wilson,hank.wilson76@example.com,East,Waterproof Backpack,Clothing,19,236.42,4491.98,pending,Leave at door
+10353,2024-08-14,Hank Brown,hank.brown53@example.com,East,ML in Production,Books,20,195.43,3908.6,pending,
+10244,2024-05-03,Bob Evans,bob.evans96@example.com,West,Jump Rope,Sports,13,227.9,2962.7,pending,Expedited shipping
+10354,2024-09-05,Carol Evans,carol.evans73@example.com,East,Portable SSD,Electronics,6,24.36,146.16,refunded,
+10518,2024-02-05,Negative Test,negative@example.com,South,Waterproof Backpack,Clothing,-1,99.99,-99.99,completed,Negative value
+10298,2024-01-30,Emma Williams,emma.williams16@example.com,South,Webcam HD,Electronics,4,138.74,554.96,completed,
+10485,2024-09-14,Customer 8,customer8@shop.com,East,Cast Iron Pan,Home,8,195.54,2202.12,refunded,Total mismatch
+10005,01/08/2025,Jack Wilson,jack.wilson74@example.com,West,Resistance Bands Set,Sports,13,28.25,367.25,cancelled,Gift wrap requested
+10125,2024-05-19,Jack Moore,jack.moore9@example.com,East,SQL Performance Tips,Books,1,58.51,58.51,pending,Gift wrap requested
+10405,2024-10-25,Alice Moore,alice.moore19@example.com,West,Jump Rope,Sports,14,243.44,3408.16,completed,
+10203,2024-03-21,Frank Taylor,frank.taylor83@example.com,West,LED Desk Lamp,Home,7,227.99,1595.93,cancelled,
+10062,2024-06-26,Grace Davis,grace.davis14@example.com,West,Data Engineering Guide,Books,17,196.02,3332.34,completed,Leave at door
+10300,2025-02-03,Iris Jones,iris.jones34@example.com,East,Wireless Headphones,Electronics,11,243.09,2673.99,cancelled,
+10142,2024-01-21,Frank Wilson,frank.wilson37@example.com,South,LED Desk Lamp,Home,17,159.21,2706.57,pending,Leave at door
+10407,2024-04-14,Iris Moore,iris.moore31@example.com,North,ML in Production,Books,4,186.75,747.0,pending,Call before delivery
+10086,2024-10-08,Carol Taylor,carol.taylor71@example.com,South,ML in Production,Books,16,40.82,653.12,pending,
+10008,09/30/2024,Frank Smith,frank.smith30@example.com,South,Compression Shorts,Clothing,13,84.63,1100.19,pending,
+10167,2025-02-09,Alice Williams,alice.williams78@example.com,North,Webcam HD,Electronics,12,156.36,1876.32,pending,
+10223,2025-01-30,Grace Taylor,grace.taylor36@example.com,East,Waterproof Backpack,Clothing,5,295.77,1478.85,pending,
+10325,2024-10-21,Frank Martin,frank.martin4@example.com,West,Python Cookbook,Books,6,74.78,448.68,cancelled,
+10121,2024-08-30,Carol Evans,carol.evans8@example.com,North,Wireless Headphones,Electronics,3,132.4,397.2,cancelled,Call before delivery
+10520,2024-05-19,Negative Test,negative@example.com,West,Waterproof Backpack,Clothing,-3,12.0,-36.0,completed,Negative value
+10112,11/01/2024,Bob Evans,bob.evans27@example.com,North,Mechanical Keyboard,Electronics,8,296.69,2373.52,pending,Call before delivery
+10342,2024-09-07,Frank Williams,frank.williams58@example.com,East,Portable SSD,Electronics,13,59.54,774.02,refunded,
+10443,2024-11-28,Unknown Customer,,East,Portable SSD,Electronics,5,126.88,634.4,cancelled,Missing email
+10027,2024-02-05,Jack Martin,jack.martin6@example.com,North,Compression Shorts,Clothing,4,282.76,1131.04,pending,Call before delivery
+10455,2024-11-15,Unknown Customer,,East,Waterproof Backpack,Clothing,8,93.51,748.08,completed,Missing email
+10185,2024-04-07,Hank Smith,hank.smith12@example.com,South,Silicone Spatula Set,Home,15,152.13,2281.95,cancelled,Leave at door
+10287,2024-02-10,Duplicate Entry,dup@example.com,South,Python Cookbook,Books,3,38.52,115.56,cancelled,Duplicate order_id
+10153,2024-06-27,Grace Jones,grace.jones48@example.com,North,Bamboo Cutting Board,Home,13,153.09,1990.17,pending,Gift wrap requested
+10327,2024-09-08,Iris Davis,iris.davis1@example.com,North,Wireless Headphones,Electronics,8,182.48,1459.84,completed,Expedited shipping
+10247,2024-12-04,Bob Taylor,bob.taylor20@example.com,West,Portable SSD,Electronics,10,240.42,2404.2,completed,Leave at door
+10130,2024-07-21,Emma Taylor,emma.taylor42@example.com,North,USB-C Hub,Electronics,10,283.86,2838.6,pending,
+10509,2024-05-13,Status Test 7,statustest7@example.com,South,Data Engineering Guide,Books,1,67.56,67.56,REFUNDED,Inconsistent status
+10492,2024-02-20,Customer 15,customer15@shop.com,South,USB-C Hub,Electronics,5,100.54,662.97,refunded,Total mismatch
+10282,2024-01-02,David Moore,david.moore28@example.com,North,Stainless Water Bottle,Home,3,239.72,719.16,refunded,Leave at door
+10382,2024-04-16,Bob Martin,bob.martin86@example.com,West,Python Cookbook,Books,1,8.76,8.76,completed,Leave at door
+10022,2024-08-27,David Brown,david.brown25@example.com,North,Wireless Headphones,Electronics,13,219.82,2857.66,completed,Call before delivery
+10373,01/09/2025,David Brown,david.brown89@example.com,East,Mechanical Keyboard,Electronics,17,61.22,1040.74,completed,Expedited shipping
+10323,2024-07-17,Emma Smith,emma.smith61@example.com,East,Running Jacket,Clothing,11,181.14,1992.54,completed,Call before delivery
+10082,2024-08-28,Bob Davis,bob.davis45@example.com,West,Python Cookbook,Books,19,133.58,2538.02,refunded,Leave at door
+10166,2025-01-02,Jack Moore,jack.moore36@example.com,West,Compression Shorts,Clothing,12,136.9,1642.8,cancelled,
+10480,2025-01-17,Customer 3,customer3@shop.com,South,Cast Iron Pan,Home,4,149.73,978.97,pending,Total mismatch
+10160,06/25/2024,Iris Wilson,iris.wilson83@example.com,South,Portable SSD,Electronics,11,44.35,487.85,cancelled,Gift wrap requested
+10349,2024-02-27,Bob Martin,bob.martin13@example.com,West,Merino Wool Socks,Clothing,19,178.43,3390.17,completed,Expedited shipping
+10200,2024-05-28,Hank Brown,hank.brown26@example.com,North,Data Engineering Guide,Books,12,277.57,3330.84,cancelled,Call before delivery
+10243,2024-04-01,Bob Taylor,bob.taylor21@example.com,East,USB-C Hub,Electronics,19,47.54,903.26,refunded,Call before delivery
+10107,2024-11-13,Emma Moore,emma.moore15@example.com,East,Foam Roller,Sports,3,192.44,577.32,refunded,Gift wrap requested
+10341,2024-02-19,Bob Taylor,bob.taylor51@example.com,North,Merino Wool Socks,Clothing,10,293.22,2932.2,refunded,Leave at door
+10267,"Jan 03, 2024",Frank Wilson,frank.wilson26@example.com,South,Waterproof Backpack,Clothing,3,175.31,525.93,pending,Leave at door
+10049,2024-08-21,Jack Evans,jack.evans55@example.com,South,Silicone Spatula Set,Home,18,180.65,3251.7,refunded,Call before delivery
+10503,2024-06-07,Status Test 1,statustest1@example.com,South,Waterproof Backpack,Clothing,8,78.91,631.28,COMPLETED,Inconsistent status
+10377,2025-02-09,Bob Smith,bob.smith7@example.com,North,Stainless Water Bottle,Home,18,188.82,3398.76,completed,
+10236,2024-09-15,Hank Smith,hank.smith1@example.com,West,Data Engineering Guide,Books,20,193.12,3862.4,refunded,Call before delivery
+10102,2024-11-21,Emma Davis,emma.davis5@example.com,South,Jump Rope,Sports,5,190.33,951.65,completed,Call before delivery
+10018,2024-12-19,Bob Brown,bob.brown29@example.com,South,ML in Production,Books,12,134.24,1610.88,refunded,
+10378,2024-02-29,Carol Brown,carol.brown89@example.com,West,LED Desk Lamp,Home,4,166.44,665.76,refunded,
+10127,2025-01-04,Carol Martin,carol.martin7@example.com,East,Gym Gloves,Sports,3,265.58,796.74,pending,
+10227,2024-06-18,Alice Taylor,alice.taylor49@example.com,North,Stainless Water Bottle,Home,3,163.01,489.03,pending,
+10132,2025-01-07,Duplicate Entry,dup@example.com,South,Data Engineering Guide,Books,2,25.02,50.04,completed,Duplicate order_id
+10395,2025-02-22,Frank Davis,frank.davis15@example.com,South,Stainless Water Bottle,Home,18,231.38,4164.84,refunded,
+10198,2024-05-22,Frank Davis,frank.davis45@example.com,East,Waterproof Backpack,Clothing,10,212.94,2129.4,refunded,Call before delivery
+10128,2024-02-11,Emma Brown,emma.brown97@example.com,East,LED Desk Lamp,Home,16,184.08,2945.28,refunded,Call before delivery
+10366,2024-12-02,Iris Williams,iris.williams88@example.com,South,Data Engineering Guide,Books,16,42.74,683.84,cancelled,Expedited shipping
+10394,2024-01-19,Hank Wilson,hank.wilson47@example.com,North,Portable SSD,Electronics,20,193.07,3861.4,pending,
+10415,2025-01-17,Duplicate Entry,dup@example.com,West,Cast Iron Pan,Home,2,86.88,173.76,pending,Duplicate order_id
+10063,2024-07-04,Jack Evans,jack.evans62@example.com,West,Compression Shorts,Clothing,6,221.46,1328.76,cancelled,Leave at door
+10007,2024-11-21,Bob Martin,bob.martin82@example.com,East,Waterproof Backpack,Clothing,12,66.8,801.6,cancelled,Gift wrap requested
+10425,2024-11-01,David Moore,david.moore83@example.com,West,Gym Gloves,Sports,3,94.88,284.64,cancelled,Call before delivery
+10391,2024-01-06,Hank Wilson,hank.wilson31@example.com,South,Yoga Mat,Sports,16,261.47,4183.52,completed,Expedited shipping
+10257,2025-01-28,Grace Davis,grace.davis18@example.com,North,Cast Iron Pan,Home,15,240.31,3604.65,completed,
+10197,2024-03-29,Jack Davis,jack.davis25@example.com,West,Jump Rope,Sports,18,109.51,1971.18,cancelled,Gift wrap requested
+10186,2024-09-15,Emma Davis,emma.davis77@example.com,West,Merino Wool Socks,Clothing,19,109.1,2072.9,completed,
+10482,2024-12-12,Customer 5,customer5@shop.com,West,Resistance Bands Set,Sports,9,192.02,2769.26,cancelled,Total mismatch
+10074,2024-02-13,Iris Moore,iris.moore58@example.com,South,Portable SSD,Electronics,14,183.86,2574.04,pending,Leave at door
+10402,2024-05-20,Grace Martin,grace.martin90@example.com,West,SQL Performance Tips,Books,15,242.41,3636.15,pending,
+10273,2024-08-15,Emma Smith,emma.smith36@example.com,West,Running Jacket,Clothing,19,14.1,267.9,pending,Gift wrap requested
+10058,2025-01-18,Alice Brown,alice.brown26@example.com,North,Python Cookbook,Books,3,235.46,706.38,completed,

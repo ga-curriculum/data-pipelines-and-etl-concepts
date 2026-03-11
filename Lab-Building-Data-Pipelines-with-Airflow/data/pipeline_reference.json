@@ -1,0 +1,158 @@
+{
+  "document": "ETL/ELT Pipeline Reference",
+  "module": 9,
+  "title": "Data Pipelines and ETL Concepts",
+  "tool": "Apache Airflow",
+  "version": "1.0",
+
+  "etl_stages": {
+    "description": "In ETL, data is extracted from sources, transformed on an intermediary server, then loaded into the target system. Transformation happens BEFORE the data enters the warehouse.",
+    "stages": {
+      "extract": {
+        "description": "Pull raw data from one or more source systems.",
+        "common_tools": ["Python (pandas, requests)", "Apache Sqoop", "Fivetran", "Stitch"],
+        "example": "Read a CSV file from an S3 bucket and load it into a pandas DataFrame."
+      },
+      "transform": {
+        "description": "Clean, validate, reshape, and enrich the data before loading. Runs on a dedicated ETL server or compute layer.",
+        "common_tools": ["pandas", "PySpark", "Apache Beam", "Talend", "Informatica"],
+        "example": "Standardize date formats, remove duplicates, cast data types, recalculate derived columns."
+      },
+      "load": {
+        "description": "Write the cleaned, transformed data into the destination system (e.g., data warehouse, database, data lake).",
+        "common_tools": ["psycopg2", "SQLAlchemy", "BigQuery Python client", "Redshift COPY"],
+        "example": "Insert cleaned rows into a PostgreSQL staging table using a bulk INSERT statement."
+      }
+    }
+  },
+
+  "elt_stages": {
+    "description": "In ELT, raw data is extracted and loaded into the warehouse first. Transformation happens INSIDE the warehouse using its own compute engine. Best suited for cloud-scale analytical systems.",
+    "stages": {
+      "extract": {
+        "description": "Pull raw data from source systems, often with minimal pre-processing.",
+        "common_tools": ["Fivetran", "Airbyte", "Stitch", "custom Python scripts"],
+        "example": "Sync raw transaction records from a Stripe API into a BigQuery landing zone table."
+      },
+      "load": {
+        "description": "Write raw data directly into the warehouse, typically into a raw or staging schema.",
+        "common_tools": ["BigQuery Storage API", "Snowflake Snowpipe", "dbt seed", "Airbyte"],
+        "example": "Stream raw JSON payloads into a BigQuery raw.events table with no transformation."
+      },
+      "transform": {
+        "description": "Use in-warehouse SQL transformations (often managed by dbt) to build clean, modelled tables on top of raw data.",
+        "common_tools": ["dbt (data build tool)", "BigQuery SQL", "Snowflake SQL", "Spark SQL"],
+        "example": "Run a dbt model that joins raw.orders with raw.customers to produce analytics.order_summary."
+      }
+    }
+  },
+
+  "airflow_components": {
+    "dag": {
+      "description": "Directed Acyclic Graph. A collection of tasks and their dependencies, defining a complete pipeline. A DAG has no circular dependencies — tasks flow in one direction.",
+      "example": "A DAG named 'sales_etl_pipeline' runs daily and contains 5 tasks in sequence."
+    },
+    "task": {
+      "description": "A single unit of work within a DAG. Each task is an instance of an Operator and appears as a node in the DAG graph.",
+      "example": "The task 'transform_data' calls a Python function that cleans a DataFrame."
+    },
+    "operator": {
+      "description": "A template that defines the type of work a task performs. Common operators include PythonOperator, BashOperator, PostgresOperator, and BigQueryOperator.",
+      "example": "PythonOperator(task_id='extract', python_callable=extract_raw_data) creates a task that runs a Python function."
+    },
+    "sensor": {
+      "description": "A special Operator that waits for a condition to be true before allowing downstream tasks to proceed. Useful for waiting on files, database states, or external APIs.",
+      "example": "FileSensor(task_id='wait_for_file', filepath='/data/sales.csv') pauses the pipeline until the file appears."
+    },
+    "xcom": {
+      "description": "Cross-communication mechanism in Airflow. Allows tasks to push and pull small pieces of data (e.g., row counts, status flags, serialized DataFrames) between each other.",
+      "example": "ti.xcom_push(key='row_count', value=1500) in Task A; ti.xcom_pull(task_ids='task_a', key='row_count') in Task B."
+    },
+    "connection": {
+      "description": "A stored credential or connection string configured in the Airflow UI or environment variables. Operators use connections to authenticate with external systems.",
+      "example": "A Postgres connection with conn_id='postgres_main' stores the host, port, username, and password for a PostgreSQL database."
+    },
+    "schedule_interval": {
+      "description": "Defines how often a DAG runs. Accepts cron expressions, preset strings (@daily, @hourly), or timedelta objects.",
+      "example": "'0 6 * * *' runs the DAG at 6:00 AM every day. '@weekly' runs it once a week."
+    }
+  },
+
+  "data_quality_checks": {
+    "completeness": {
+      "description": "All required fields are present and non-null.",
+      "how_to_check": "df['email'].isnull().mean() — calculate the fraction of null values per column.",
+      "threshold": "Alert if null rate > 5% in critical columns (e.g., customer_email, order_id)."
+    },
+    "consistency": {
+      "description": "Values conform to expected formats and conventions across the dataset.",
+      "how_to_check": "Check that status values belong to an allowed set: {'completed', 'pending', 'cancelled', 'refunded'}.",
+      "threshold": "Alert if more than 2% of rows contain out-of-vocabulary values."
+    },
+    "validity": {
+      "description": "Values fall within acceptable ranges and types for the business domain.",
+      "how_to_check": "Assert unit_price > 0, quantity > 0, order_date <= today, total_amount == quantity * unit_price.",
+      "threshold": "Alert if more than 1% of rows fail range or type validation."
+    },
+    "timeliness": {
+      "description": "Data arrives within the expected time window and contains no future-dated records.",
+      "how_to_check": "Compare max(order_date) against today's date; flag rows where order_date > datetime.now().",
+      "threshold": "Alert if any future-dated records are detected."
+    },
+    "uniqueness": {
+      "description": "Primary key columns contain no duplicate values.",
+      "how_to_check": "df['order_id'].duplicated().sum() — count rows with a repeated order_id.",
+      "threshold": "Alert if duplicate rate > 1% on primary key columns."
+    }
+  },
+
+  "common_operators": {
+    "PythonOperator": {
+      "use_case": "Execute any Python function as a DAG task. Most flexible operator; ideal for custom extraction, transformation, and logging logic.",
+      "import_path": "from airflow.operators.python import PythonOperator"
+    },
+    "BashOperator": {
+      "use_case": "Execute a shell command or bash script as a DAG task. Useful for running CLI tools, dbt commands, or file operations.",
+      "import_path": "from airflow.operators.bash import BashOperator"
+    },
+    "PostgresOperator": {
+      "use_case": "Execute SQL statements against a PostgreSQL database. Requires a Postgres connection configured in Airflow.",
+      "import_path": "from airflow.providers.postgres.operators.postgres import PostgresOperator"
+    },
+    "BigQueryOperator": {
+      "use_case": "Execute SQL queries against Google BigQuery. Requires the Google Cloud provider package and a GCP connection.",
+      "import_path": "from airflow.providers.google.cloud.operators.bigquery import BigQueryExecuteQueryOperator"
+    },
+    "EmailOperator": {
+      "use_case": "Send an email notification as a pipeline step. Often used to alert stakeholders when a pipeline completes or fails.",
+      "import_path": "from airflow.operators.email import EmailOperator"
+    },
+    "BranchPythonOperator": {
+      "use_case": "Conditionally route execution to one of multiple downstream tasks based on the return value of a Python function.",
+      "import_path": "from airflow.operators.python import BranchPythonOperator"
+    }
+  },
+
+  "pipeline_patterns": {
+    "fan_out": {
+      "description": "One upstream task triggers multiple downstream tasks that run in parallel. Use when downstream tasks are independent of each other.",
+      "mermaid_snippet": "graph LR\n  extract --> transform_a\n  extract --> transform_b\n  extract --> transform_c"
+    },
+    "fan_in": {
+      "description": "Multiple upstream tasks must all complete before a single downstream task runs. Use for aggregation or merge steps.",
+      "mermaid_snippet": "graph LR\n  transform_a --> load\n  transform_b --> load\n  transform_c --> load"
+    },
+    "branching": {
+      "description": "A BranchPythonOperator inspects data or conditions and routes execution to one of several alternative paths. Unselected paths are skipped.",
+      "mermaid_snippet": "graph LR\n  validate --> branch{Quality OK?}\n  branch -->|Yes| transform\n  branch -->|No| quarantine"
+    },
+    "sensor_gating": {
+      "description": "A Sensor task waits for an external condition (file arrival, API response, table existence) before allowing downstream tasks to start.",
+      "mermaid_snippet": "graph LR\n  wait_for_file[FileSensor] --> extract --> transform --> load"
+    },
+    "linear_sequence": {
+      "description": "The simplest pattern: tasks run one after another in a fixed order. Use when each step depends on the output of the previous step.",
+      "mermaid_snippet": "graph LR\n  extract --> validate --> transform --> load --> notify"
+    }
+  }
+}
