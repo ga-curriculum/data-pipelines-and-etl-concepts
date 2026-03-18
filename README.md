@@ -461,6 +461,121 @@ def validate_with_assertions(df: pd.DataFrame) -> None:
 
 ---
 
+---
+
+## AI Integration: Data Pipelines for AI and ML Systems
+
+![AI Integration](https://img.shields.io/badge/AI_Integration-Enabled-E3B341?style=for-the-badge&logo=anthropic&logoColor=white)
+
+Every AI system depends on data pipelines. A model does not train itself — it trains on data that was extracted from source systems, transformed into a clean and consistent format, and loaded into a training-ready store. The ETL and ELT concepts, Airflow DAG structure, and data quality assertions you learned in this module are the foundation of what the industry calls the **ML data stack**.
+
+### The AI Data Pipeline Pattern
+
+An AI pipeline extends the ETL pattern with two additional stages: feature engineering (transforming raw data into model inputs) and prediction serving (storing model outputs back into the data system). The Airflow DAG structure from this module maps directly onto this extended flow:
+
+```python
+from airflow import DAG
+from airflow.operators.python import PythonOperator
+from datetime import datetime, timedelta
+
+# AI training pipeline — extends the ETL pattern you built in this module
+with DAG(
+    dag_id="daily_churn_model_training",
+    schedule_interval="0 2 * * *",   # 2am daily — after nightly ETL completes
+    start_date=datetime(2025, 1, 1),
+    catchup=False,
+    default_args={"retries": 2, "retry_delay": timedelta(minutes=5)}
+) as dag:
+
+    # Stage 1: Extract — same as any ETL pipeline
+    extract = PythonOperator(
+        task_id="extract_orders",
+        python_callable=extract_orders_from_postgres
+    )
+
+    # Stage 2: Validate — data quality assertions before the model sees anything
+    validate = PythonOperator(
+        task_id="validate_training_data",
+        python_callable=assert_training_data_quality
+    )
+
+    # Stage 3: Feature engineering — transform raw data into model inputs
+    build_features = PythonOperator(
+        task_id="build_customer_features",
+        python_callable=compute_churn_features   # aggregations, lag variables, etc.
+    )
+
+    # Stage 4: Train — the model training job itself
+    train_model = PythonOperator(
+        task_id="train_churn_model",
+        python_callable=train_and_evaluate_model
+    )
+
+    # Stage 5: Store predictions — write model outputs back to the warehouse
+    store_predictions = PythonOperator(
+        task_id="store_predictions",
+        python_callable=write_predictions_to_bigquery
+    )
+
+    # Dependencies — same linear chain pattern from this module
+    extract >> validate >> build_features >> train_model >> store_predictions
+```
+
+The structure is identical to the ETL DAG you built — the AI-specific logic lives inside the Python callables, not in the DAG structure itself.
+
+### Data Quality Assertions for Training Data
+
+The assertion pattern from this module is especially critical for AI pipelines, because a model will train on whatever data you give it — including corrupt, stale, or imbalanced data — without warning. Bad training data produces a model that appears to work but makes systematically wrong predictions:
+
+```python
+def assert_training_data_quality(df):
+    """
+    Data quality checks specific to ML training data.
+    Run these before every training job — never train on unvalidated data.
+    """
+    # 1. Minimum volume — too few examples = model cannot generalise
+    assert len(df) >= 10_000, \
+        f"Training set too small: {len(df)} rows. Minimum 10,000 required."
+
+    # 2. Label balance — heavily imbalanced labels produce biased models
+    churn_rate = df["churned"].mean()
+    assert 0.05 <= churn_rate <= 0.50, \
+        f"Label imbalance detected: churn rate = {churn_rate:.1%}. Check data pipeline."
+
+    # 3. No data leakage — features must not contain information from the future
+    assert "next_order_date" not in df.columns, \
+        "Potential data leakage: next_order_date should not be a training feature."
+
+    # 4. Feature completeness — key features must not have excessive nulls
+    null_rates = df[["total_orders", "avg_order_value", "days_inactive"]].isnull().mean()
+    assert (null_rates < 0.05).all(), \
+        f"Excessive nulls in key features:\n{null_rates[null_rates >= 0.05]}"
+
+    print(f"Training data validated: {len(df):,} rows, churn rate {churn_rate:.1%}")
+```
+
+These assertions run as a dedicated DAG task before the training task — if any assertion fails, the pipeline stops and the model does not retrain on bad data. This is the same principle as the `assert_no_nulls` and `assert_valid_statuses` checks from this module, extended to AI-specific failure modes.
+
+### ELT for AI: Raw Data First, Transform Later
+
+The ELT pattern is increasingly preferred for AI pipelines because it preserves raw data — and raw data is what models train on. An ETL pipeline that transforms data before loading it may discard information that later proves useful for a new model version:
+
+```
+Raw event logs → BigQuery (raw, untransformed)
+                    ↓
+             dbt models (feature engineering)
+                    ↓
+             ml_features.customer_ltv (training-ready)
+                    ↓
+             Python training script → model artifact
+```
+
+Loading raw data first (ELT) means you can recompute features differently for each model experiment without re-extracting from the source system.
+
+> 🧠 **Key insight:** The data engineer building the pipeline and the data scientist training the model are often different people. The pipeline is the contract between them — it determines what data the model sees, in what format, and at what quality level. Every assertion in the pipeline protects the model from training on data that would make it fail in production.
+
+---
+
 ## Wrap-Up Reflection
 
 **Q1 — Apply to a new scenario:**
