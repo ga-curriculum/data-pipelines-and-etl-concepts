@@ -170,7 +170,7 @@ df = pd.read_csv(RAW_DATA_PATH, dtype=str)     # read all columns as strings
 logging.info("Shape: %d rows × %d columns", df.shape[0], df.shape[1])
 logging.info("Columns: %s", list(df.columns))
 
-# Push to XCom — serialise as JSON string so Airflow can store it
+# Push to XCom — serialize as JSON string so Airflow can store it
 context["ti"].xcom_push(key="raw_data", value=df.to_json(orient="records"))
 context["ti"].xcom_push(key="raw_row_count", value=df.shape[0])
 

@@ -165,13 +165,21 @@
 
 ## AI Reflection
 
-Data pipeline orchestration is a domain where AI tools can both help and mislead.
+Use an AI assistant of your choice and ask:
 
-**Q1: If you asked an AI assistant to generate an Airflow DAG for you, what parts of the generated code would you trust immediately, and what parts would you verify carefully before using in production?**
+> *"What are the most common ETL pipeline failures in production ML systems, and how do you prevent them? Focus specifically on failures that cause silent model degradation — situations where the pipeline succeeds but the model's performance degrades."*
 
-**Q2: How could an AI tool assist with the data quality validation step — for example, suggesting thresholds or identifying patterns in messy data?**
+**Summarize the AI's response in your own words (3–5 sentences):**
 
-**Q3: What risks arise from using AI-generated pipeline code without understanding the underlying orchestration concepts covered in this module?**
+> Your summary:
+
+**Did the AI mention data drift? How did it describe the concept compared to what you read in this module?**
+
+> Your answer:
+
+**What would you add to the AI's answer based on what you built in this lab?**
+
+> Your answer:
 
 ---
 

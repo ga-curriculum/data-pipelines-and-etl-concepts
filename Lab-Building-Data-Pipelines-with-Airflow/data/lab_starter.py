@@ -47,7 +47,7 @@ default_args = {
 # ---------------------------------------------------------------------------
 with DAG(
     dag_id="sales_etl_pipeline",         # unique identifier shown in the Airflow UI
-    description="Extract, validate, transform, and summarise sales data",
+    description="Extract, validate, transform, and summarize sales data",
     schedule_interval="@daily",          # TODO (Task 2): Try changing to a cron expression, e.g. "0 6 * * *"
     start_date=days_ago(1),              # run from yesterday so a backfill is triggered immediately
     catchup=False,                       # do not run missed historical intervals
@@ -181,31 +181,30 @@ with DAG(
     t_extract = PythonOperator(
         task_id="extract_raw_data",
         python_callable=extract_raw_data,
-        provide_context=True,  # passes the Airflow context dict (including 'ti') to the function
     )
 
     t_validate = PythonOperator(
         task_id="validate_data_quality",
         python_callable=validate_data_quality,
-        provide_context=True,
+
     )
 
     t_transform = PythonOperator(
         task_id="transform_data",
         python_callable=transform_data,
-        provide_context=True,
+
     )
 
     t_summary = PythonOperator(
         task_id="generate_summary_report",
         python_callable=generate_summary_report,
-        provide_context=True,
+
     )
 
     t_log = PythonOperator(
         task_id="log_pipeline_result",
         python_callable=log_pipeline_result,
-        provide_context=True,
+
     )
 
     # -----------------------------------------------------------------------

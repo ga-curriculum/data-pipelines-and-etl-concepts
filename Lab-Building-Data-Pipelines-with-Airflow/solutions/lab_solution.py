@@ -345,31 +345,31 @@ with DAG(
     t_extract = PythonOperator(
         task_id="extract_raw_data",
         python_callable=extract_raw_data,
-        provide_context=True,
+
     )
 
     t_validate = PythonOperator(
         task_id="validate_data_quality",
         python_callable=validate_data_quality,
-        provide_context=True,
+
     )
 
     t_transform = PythonOperator(
         task_id="transform_data",
         python_callable=transform_data,
-        provide_context=True,
+
     )
 
     t_summary = PythonOperator(
         task_id="generate_summary_report",
         python_callable=generate_summary_report,
-        provide_context=True,
+
     )
 
     t_log = PythonOperator(
         task_id="log_pipeline_result",
         python_callable=log_pipeline_result,
-        provide_context=True,
+
     )
 
     # Task dependency chain — linear sequence
