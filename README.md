@@ -577,6 +577,20 @@ Loading raw data first (ELT) means you can recompute features differently for ea
 > 🧠 **Key insight:** The data engineer building the pipeline and the data scientist training the model are often different people. The pipeline is the contract between them — it determines what data the model sees, in what format, and at what quality level. Every assertion in the pipeline protects the model from training on data that would make it fail in production.
 
 ---
+### 🧪 Lab Preview: Building Data Pipelines with Airflow
+
+In the companion lab for this module, you will:
+
+1. **Explore** a messy raw CSV and identify data quality issues — null emails, duplicate order IDs, inconsistent regions and statuses, and mixed date formats
+2. **Build** a 5-task Airflow DAG with `extract → validate → transform → summarize → log` tasks connected using the `>>` operator
+3. **Implement** a data quality validation gate that fails the pipeline if null or duplicate thresholds are exceeded
+4. **Apply** a series of transformations in pandas — standardizing strings, parsing dates, recalculating totals, and deduplicating rows
+5. **Monitor** the pipeline run in the Airflow UI and inspect task logs to verify each step's output
+6. **Generate** a revenue summary report grouped by region and category and answer ETL vs ELT reflection questions
+
+The lab is in [`Lab-Building-Data-Pipelines-with-Airflow/README.md`](./Lab-Building-Data-Pipelines-with-Airflow/README.md).
+
+---
 
 ## Wrap-Up Reflection
 
