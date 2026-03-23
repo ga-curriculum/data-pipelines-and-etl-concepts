@@ -2,6 +2,7 @@
 # Module 9: Data Pipelines and ETL Concepts
 
 ![Module 9 - Data Pipelines & ETL](https://img.shields.io/badge/Module_9-Data_Pipelines_%26_ETL-58A6FF?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Duration](https://img.shields.io/badge/Duration-120_min-3FB950?style=for-the-badge)
 ![Tool - Apache Airflow](https://img.shields.io/badge/Tool-Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
 ![Level - Intermediate](https://img.shields.io/badge/Level-Intermediate-F78166?style=for-the-badge)
 
